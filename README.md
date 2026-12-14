@@ -1,50 +1,95 @@
-# WeatherNow 🌤️
+Amirtha768
+WeatherNow
+Repository navigation
+Code
+Issues
+Pull requests
+Agents
+Actions
+Projects
+Wiki
+Security and quality
+Insights
+Settings
+Files
+Go to file
+t
+T
+README.md
+index.html
+script.js
+style.css
+WeatherNow
+/
+README.md
+in
+main
 
-A simple Weather Dashboard UI built using HTML and CSS as part of my SkillMe Full Stack Engineer Internship – Week 1 task.
+Edit
 
-## 📌 Project Overview
+Preview
+Indent mode
 
-WeatherNow is a static weather dashboard that displays sample weather information in a clean and user-friendly layout.
+Spaces
+Indent size
 
-## ✨ Features
+2
+Line wrap mode
 
-- City search bar UI
-- Current weather card
-- Temperature and weather conditions
-- Wind speed and humidity details
-- 7-day weather forecast cards
-- Responsive layout using CSS Flexbox
+No wrap
+Editing README.md file contents
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+# WeatherNow – City Weather Dashboard
 
-## 🛠️ Technologies Used
+A responsive weather dashboard built using HTML, CSS and JavaScript.
 
-- HTML5
-- CSS3
-- JavaScript (to be implemented in Week 2)
+## Features
+- Current weather display
+- 7-day weather forecast
+- Dynamic JavaScript rendering
+- Celsius / Fahrenheit toggle
+- City search functionality
+- Responsive design
 
-## 📂 Project Structure
+## Technologies
+- HTML
+- CSS
+- JavaScript
 
-- `index.html` – Dashboard structure
-- `style.css` – Styling and layout
-- `script.js` – Reserved for future JavaScript functionality
-
-## 🚀 How to Run
-
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
-
-## 📚 Internship
-
-**SkillMe – Full Stack Engineer Remote Internship**
-
-Week 1: Weather Dashboard Layout with HTML & CSS.
-
-## 👩‍💻 Author
-
+## Developer
 Amirtha M
+Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
+No file chosen
+Attach files by dragging & dropping, selecting or pasting them.
+Commit changes
+There was an error committing your changes: A file with the same name already exists. Please choose a different name and try again.
+Commit message
+Add README.md for WeatherNow project
+Copilot commit message generated: Add README.md for WeatherNow project
+Extended description
+Add an optional extended description...
 
-GitHub: https://github.com/Amirtha768
+Message and description suggested by Copilot.
+Direct commit or PR
 
----
+Commit directly to the main branch
 
-*This is the initial static UI. JavaScript functionality and live weather data will be added in upcoming weeks.*
+Create a new branch for this commit and start a pull request Learn more about pull requests
