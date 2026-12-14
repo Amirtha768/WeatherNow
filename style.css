@@ -7,122 +7,109 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #74ebd5, #9face6);
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
     min-height: 100vh;
     padding: 30px 15px;
-    color: #222;
+    text-align: center;
 }
 
 .container {
-    max-width: 900px;
+    max-width: 850px;
     margin: auto;
     background: white;
     padding: 30px;
     border-radius: 20px;
-    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+    box-shadow: 0 5px 20px #0002;
 }
 
-header {
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-header h1 {
-    color: #2879bd;
-    margin-bottom: 8px;
+h1 {
+    color: #176b87;
+    margin-bottom: 10px;
 }
 
 form {
     display: flex;
     gap: 10px;
-    margin-bottom: 15px;
+    margin: 25px auto;
+    max-width: 450px;
 }
 
 input {
     flex: 1;
-    padding: 13px;
+    padding: 12px;
     border: 1px solid #ccc;
     border-radius: 8px;
+    min-width: 0;
 }
 
 button {
     padding: 12px 18px;
-    background: #2879bd;
+    background: #176b87;
     color: white;
     border: none;
     border-radius: 8px;
     cursor: pointer;
 }
 
-button:hover {
-    background: #15558d;
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
 }
 
 #message {
-    color: #d33;
-    text-align: center;
-    margin: 10px;
+    margin: 15px;
+    color: #d35400;
+    font-weight: bold;
 }
 
 .current-weather {
-    text-align: center;
+    background: #e8f7fc;
     padding: 25px;
-    background: #eaf5ff;
     border-radius: 15px;
     margin: 20px 0;
 }
 
-.weather-icon {
+.emoji {
     font-size: 55px;
-    margin: 12px;
-}
-
-#temperature {
-    font-size: 45px;
-    color: #2879bd;
-    margin: 10px;
+    margin: 15px;
 }
 
 .details {
     display: flex;
     justify-content: center;
-    gap: 30px;
-    margin: 20px;
+    gap: 25px;
     flex-wrap: wrap;
+    margin: 20px;
 }
 
-.forecast-grid {
+.forecast {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(95px, 1fr));
+    gap: 12px;
     margin-top: 20px;
 }
 
 .forecast-card {
-    background: #eaf5ff;
-    padding: 18px 10px;
-    text-align: center;
+    background: #e8f7fc;
+    padding: 15px 8px;
     border-radius: 12px;
 }
 
-.forecast-card p {
+.forecast-card .emoji {
+    font-size: 30px;
     margin: 10px 0;
 }
 
-@media (max-width: 600px) {
+.forecast-card p {
+    margin: 6px 0;
+}
+
+@media (max-width: 500px) {
     .container {
         padding: 18px;
     }
 
-    .forecast-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
     form {
         flex-direction: column;
-    }
-
-    .details {
-        gap: 15px;
     }
 }
