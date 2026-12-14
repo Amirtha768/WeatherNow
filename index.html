@@ -4,29 +4,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WeatherNow</title>
+    <meta name="description" content="WeatherNow - Live weather and 7-day forecast for your favourite cities.">
+    <title>WeatherNow - Live Weather Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
-        <h1>🌤️ WeatherNow</h1>
-        <p>Live City Weather Dashboard</p>
+    <main class="container">
+
+        <header>
+            <h1>🌤️ WeatherNow</h1>
+            <p>Live City Weather Dashboard</p>
+        </header>
 
         <form id="searchForm">
             <input
                 type="text"
                 id="cityInput"
-                placeholder="Enter city name"
+                placeholder="Enter city name..."
+                aria-label="Enter city name"
+                required
             >
             <button type="submit" id="searchButton">Search</button>
         </form>
 
-        <p id="message"></p>
+        <p id="message" role="status" aria-live="polite"></p>
 
         <section class="current-weather">
-            <h2 id="city">Madurai</h2>
+
+            <div class="city-heading">
+                <h2 id="city">Madurai</h2>
+                <button id="saveCityButton" type="button">
+                    ☆ Save City
+                </button>
+            </div>
+
             <div id="currentEmoji" class="emoji">🌤️</div>
+
             <h1 id="temperature">--°C</h1>
             <p id="condition">Loading...</p>
 
@@ -35,12 +49,29 @@
                 <p>💨 Wind: <span id="wind">--</span> km/h</p>
             </div>
 
-            <button id="unitToggle">Switch to °F</button>
+            <button id="unitToggle" type="button">
+                Switch to °F
+            </button>
+
         </section>
 
-        <h2>7-Day Forecast</h2>
-        <div id="forecast" class="forecast"></div>
-    </div>
+        <section class="saved-section">
+            <h2>⭐ My Favourite Cities</h2>
+            <div id="savedCities" class="saved-cities">
+                <p>No saved cities yet.</p>
+            </div>
+        </section>
+
+        <section class="forecast-section">
+            <h2>📅 7-Day Forecast</h2>
+            <div id="forecast" class="forecast"></div>
+        </section>
+
+        <footer>
+            <p>WeatherNow © 2026 | Powered by Open-Meteo</p>
+        </footer>
+
+    </main>
 
     <script src="script.js"></script>
 </body>
